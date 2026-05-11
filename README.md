@@ -38,4 +38,4 @@ The player has to guess the hidden word one letter at a time before running out 
 ```bash
 Hangman-Game/
 │── hangman.py
-│── README.md
+│── README.md"# Hangman-Game" 
